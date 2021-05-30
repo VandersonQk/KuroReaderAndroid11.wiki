@@ -48,6 +48,6 @@ The application will simply not be able to read any files from the storage. This
 Kuro Reader has always been an app that valued the most for user privacy, and we always try to make it as clear as possible when we request a permission. **We do not use any "anonymous data collection" service, advertisements, or other services that may compromise your privacy or personal data**. The only "external connections" with the internet that the application makes are through the "Progress sync with Google Drive" and "Generate from web" (in the comics editor) features, and both need direct user action.
 
 ## Contact us
-Please feel free to contact us to report bugs, make suggestions or ask any questions.
+Please feel free to contact us to report bugs, make suggestions or ask any questions about the app.
 
 Email: [contato@kurotoshiro.com.br](mailto:contato@kurotoshiro.com.br)
