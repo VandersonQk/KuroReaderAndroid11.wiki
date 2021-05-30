@@ -19,6 +19,7 @@ Source: [Use of All files access (MANAGE_EXTERNAL_STORAGE) permission](https://s
 No. Only apps that were previously manually checked by the Play Store team, and that developer proved that this permission was really necessary.
 
 ![Access app-specific files](https://kurotoshiro.com.br/wp-content/uploads/2021/05/verification.png)
+
 Source: [Use of All files access (MANAGE_EXTERNAL_STORAGE) permission](https://support.google.com/googleplay/android-developer/answer/10467955)
 
 ## But why does XYZ and ABC app access files even without this permission?
