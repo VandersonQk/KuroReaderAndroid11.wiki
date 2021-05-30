@@ -1,4 +1,3 @@
-# Kuro Reader and Kuro Reader Pro
 Here will be explained some topics regarding the new permission added for Android 11 in version 1.2.6 of the app. The message shown during the permission request is somewhat exaggerated and frightening, and makes many users think that "the app can access all my data, and do whatever it wants"; but it doesn't explain anything else, for example: **all apps in PlayStore that have this permission go through an in-depth security check before being approved**. Please read carefully, it will be a few minutes that will clarify a lot.
 
   - [What is the "All files access" permission?](#what-is-the-all-files-access-permission)
